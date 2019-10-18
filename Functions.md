@@ -1,4 +1,4 @@
-Functions
+A more precise documentation of the functions can be found as comments in the code.
 
 <table>
   <tr>
