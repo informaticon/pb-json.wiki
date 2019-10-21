@@ -1,4 +1,4 @@
-A more precise documentation of the functions can be found as comments in the code.
+Most functions return a reference to the current/created node as u_json. This allows to go on from there and make multiple manipulations in one line.
 
 <table>
   <tr>
@@ -250,3 +250,5 @@ A more precise documentation of the functions can be found as comments in the co
    </td>
   </tr>
 </table>
+
+A more precise documentation of the functions can be found as comments in the code.
