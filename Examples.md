@@ -3,20 +3,20 @@ To show how it works, it’s easiest to see with a few examples. Let’s use an 
 
 ```json
 {
-	"file_name": "example.json",
-	"number": "5",
-	"articles": [
-		{
-			"name": "watch",
-			"price": 208.3,
-			"stock": true
-		},
-		{
-			"name": "phone",
-			"price": 108.55,
-			"stock": false
-		}
-	]
+  "file_name": "example.json",
+  "number": "5",
+  "articles": [
+    {
+      "name": "watch",
+      "price": 208.3,
+      "stock": true
+    },
+    {
+      "name": "phone",
+      "price": 108.55,
+      "stock": false
+    }
+  ]
 }
 ```	
 
