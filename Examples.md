@@ -1,7 +1,7 @@
 To show how it works, it’s easiest to see with a few examples. Let’s use an example json file as follows:
 
 
-```
+```json
 {
 	"file_name": "example.json",
 	"number": "5",
