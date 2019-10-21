@@ -26,7 +26,7 @@ The examples are done without error handling - just wrap the whole code with a t
 ## Parse
 
 
-```c
+```v
 u_json lu_json
 
 lu_json = create u_json
@@ -84,7 +84,7 @@ lu_json.of_get_json_string() // returns the example JSON string
 There is practicly no limit in JSON manipulation, here some simple examples.
 
 
-```c
+```v
 // parse it, change the price of an article and get the JSON String again
 lu_json.of_load_string(ls_json)
 lu_json.of_get_node("articles").of_get_node(2).of_get_node("price").of_set_value(100.5)
