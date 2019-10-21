@@ -16,14 +16,13 @@ of\_get\_node(long al\_index)|u\_json|Returns the node of index al\_index (posit
 of\_get\_node(string as\_key)|u\_json|Returns the node of as\_key (object key)
 of\_get\_parent()|u\_json|Returns the parent node (if the current node isn’t root)
 of\_get\_type()|jsonitemtype|Returns the type of the current node
-of\_get\_value\_blob()|blob|
-Returns the value of the current node
-of\_get\_value\_boolean()|boolean| 
-of\_get\_value\_date()|date| 
-of\_get\_value\_datetime()|datetime| 
-of\_get\_value\_number()|number| 
-of\_get\_value\_string()|string| 
-of\_get\_value\_time()|time| 
+of\_get\_value\_blob()|blob|Returns the value of the current node
+of\_get\_value\_boolean()|boolean|Returns the value of the current node
+of\_get\_value\_date()|date|Returns the value of the current node
+of\_get\_value\_datetime()|datetime|Returns the value of the current node
+of\_get\_value\_number()|number|Returns the value of the current node
+of\_get\_value\_string()|string|Returns the value of the current node
+of\_get\_value\_time()|time|Returns the value of the current node
 of\_key\_exists(as\_key)|boolean|Returns whether a key with the name as\_key exists in the current node
 of\_load\_file(string as\_path)|-|Loads a file at as\_path and parses it.
 of\_load\_string(string as\_json)|-|Loads a JSON string and parses it
