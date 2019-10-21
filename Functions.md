@@ -1,7 +1,7 @@
 Most functions return a reference to the current/created node as u_json. This allows to go on from there and make multiple manipulations in one line.
 
 **Function**|**Return**|**Description**
----|---|---
+:---|:---|:---
 of\_add\_node()|u\_json|Adds a new array element
 of\_add\_node(u\_json au\_json)|u\_json|Adds au\_json as a new array element
 of\_add\_node(string as\_key)|u\_json|Adds a new object element
