@@ -26,7 +26,7 @@ The examples are done without error handling - just wrap the whole code with a t
 ## Parse
 
 
-```
+```c
 u_json lu_json
 
 lu_json = create u_json
@@ -37,8 +37,8 @@ lu_json.of_get_node("articles").of_get_node(1).of_get_node("name").of_get_value_
 long ll_i
 u_json lu_article
 for ll_i = 1 to lu_json.of_get_node("articles").of_get_count()
-	lu_article = lu_json.of_get_node("articles").of_get_node(ll_i)
-	// loop through articles like that
+  lu_article = lu_json.of_get_node("articles").of_get_node(ll_i)
+  // loop through articles like that
 next
 
 // get a partial JSON string
@@ -51,7 +51,7 @@ lu_json.of_get_node("articles").of_get_node(1).of_get_json_string()
 This example shows how to create the JSON above.
 
 
-```
+```v
 u_json lu_json, lu_articles_node, lu_article
 long ll_i
 string ls_name[]
@@ -68,10 +68,10 @@ lu_json.of_add_node("number").of_set_value(5)
 lu_articles_node = lu_json.of_add_node("articles")
 
 for ll_i = 1 to upperbound(ls_name)
-	lu_article = lu_articles_node.of_add_node()
-	lu_article.of_add_node("name").of_set_value(ls_name[ll_i])
-	lu_article.of_add_node("price").of_set_value(ldo_price[ll_i])
-	lu_article.of_add_node("stock").of_set_value(lbo_stock[ll_i])
+  lu_article = lu_articles_node.of_add_node()
+  lu_article.of_add_node("name").of_set_value(ls_name[ll_i])
+  lu_article.of_add_node("price").of_set_value(ldo_price[ll_i])
+  lu_article.of_add_node("stock").of_set_value(lbo_stock[ll_i])
 next
 
 lu_json.of_get_json_string() // returns the example JSON string
