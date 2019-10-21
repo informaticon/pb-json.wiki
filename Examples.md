@@ -17,7 +17,8 @@ To show how it works, it’s easiest to see with a few examples. Let’s use an 
 			"stock": false
 		}
 	]
-}```	
+}
+```	
 
 The examples are done without error handling - just wrap the whole code with a try catch statement.
 
