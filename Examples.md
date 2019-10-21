@@ -84,7 +84,7 @@ lu_json.of_get_json_string() // returns the example JSON string
 There is practicly no limit in JSON manipulation, here some simple examples.
 
 
-```
+```c
 // parse it, change the price of an article and get the JSON String again
 lu_json.of_load_string(ls_json)
 lu_json.of_get_node("articles").of_get_node(2).of_get_node("price").of_set_value(100.5)
@@ -94,6 +94,7 @@ lu_json.of_get_json_string()
 lu_json1 = of_load_string(ls_json1)
 lu_json2 = of_load_string(ls_json2)
 for ll_i = 1 to lu_json2.of_get_node("articles").of_get_count()
-	lu_json1.of_get_node("articles").of_add_node(lu_json2.of_get_node("articles").of_get_node(ll_i))
+  lu_json1.of_get_node("articles").of_add_node(lu_json2.of_get_node("articles").of_get_node(ll_i))
 next
 lu_json1.of_get_json_string() // returns the json with combined articles
+```
