@@ -251,4 +251,4 @@ Most functions return a reference to the current/created node as u_json. This al
   </tr>
 </table>
 
-A more precise documentation of the functions can be found as comments in the code.
+A more detailed documentation of the functions can be found as comments in the code.
