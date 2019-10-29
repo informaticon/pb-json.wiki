@@ -5,7 +5,7 @@ Most functions return a reference to the current/created node as u_json. This al
 of\_add\_node()|u\_json|Adds a new array element
 of\_add\_node(u\_json au\_json)|u\_json|Adds au\_json as a new array element
 of\_add\_node(string as\_key)|u\_json|Adds a new object element
-of\_add\_node(string as\_key| u\_json au\_json)|u\_json
+of\_add\_node(string as\_key, u\_json au\_json)|u\_json|Adds au\_json as a new object element
 of\_change\_key()|u\_json|Changes the key of the current element
 of\_delete\_node(long al\_index)|u\_json|Deletes a node (object or array element) with the index al\_index
 of\_delete\_node(long as\_key)|u\_json|Deletes an object element with by key
