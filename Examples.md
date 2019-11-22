@@ -36,13 +36,13 @@ try
 	lu_json.of_load_file("example.json")
 	lu_json.of_get_node("articles").of_get_count() // returns 2
 	lu_json.of_get_node("articles").of_get_node(1).of_get_node("name").of_get_value_string() // returns "watch"
-	
+
 	for ll_i = 1 to lu_json.of_get_node("articles").of_get_count()
-	  lu_article = lu_json.of_get_node("articles").of_get_node(ll_i)
-	  // loop through articles like that
-	  messagebox('article name', lu_article.of_get_node('name').of_get_value_string())
+		lu_article = lu_json.of_get_node("articles").of_get_node(ll_i)
+		// loop through articles like that
+		messagebox('article name', lu_article.of_get_node('name').of_get_value_string())
 	next
-	
+
 	// get a partial JSON string
 	ls_string = lu_json.of_get_node("articles").of_get_node(1).of_get_json_string()
 	messagebox('partial json', ls_string)
