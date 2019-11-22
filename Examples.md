@@ -20,8 +20,6 @@ To show how it works, it’s easiest to see with a few examples. Let’s use an 
 }
 ```	
 
-The examples are done without error handling - just wrap the whole code with a try catch statement.
-
 
 ## Parse
 
@@ -46,11 +44,10 @@ try
 	// get a partial JSON string
 	ls_string = lu_json.of_get_node("articles").of_get_node(1).of_get_json_string()
 	messagebox('partial json', ls_string)
-catch (exception ex)
-	messagebox('json error', ex.getmessage(), stopsign!)
+catch (exception le_ex)
+	messagebox('json error', le_ex.getmessage(), stopsign!)
 end try
 ```
-
 
 ## Generate
 
@@ -102,10 +99,11 @@ lu_json.of_get_node("articles").of_get_node(2).of_get_node("price").of_set_value
 lu_json.of_get_json_string()
 
 // combine all articles from two json files (like the example above)
-lu_json1 = of_load_string(ls_json1)
-lu_json2 = of_load_string(ls_json2)
+lu_json1.of_load_string(ls_json1)
+lu_json2.of_load_string(ls_json2)
 for ll_i = 1 to lu_json2.of_get_node("articles").of_get_count()
-  lu_json1.of_get_node("articles").of_add_node(lu_json2.of_get_node("articles").of_get_node(ll_i))
+	lu_article = lu_json2.of_get_node("articles").of_get_node(ll_i)
+	lu_json1.of_get_node("articles").of_add_node(lu_article)
 next
 lu_json1.of_get_json_string() // returns the json with combined articles
 ```
