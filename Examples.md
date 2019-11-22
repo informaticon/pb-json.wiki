@@ -27,22 +27,28 @@ The examples are done without error handling - just wrap the whole code with a t
 
 
 ```v
-u_json lu_json
+u_json lu_json, lu_article
+long ll_i
+string ls_string
 
 lu_json = create u_json
-lu_json.of_load_file("example.json")
-lu_json.of_get_node("articles").of_get_count() // returns 2
-lu_json.of_get_node("articles").of_get_node(1).of_get_node("name").of_get_value_string() // returns "watch"
-
-long ll_i
-u_json lu_article
-for ll_i = 1 to lu_json.of_get_node("articles").of_get_count()
-  lu_article = lu_json.of_get_node("articles").of_get_node(ll_i)
-  // loop through articles like that
-next
-
-// get a partial JSON string
-lu_json.of_get_node("articles").of_get_node(1).of_get_json_string()
+try
+	lu_json.of_load_file("example.json")
+	lu_json.of_get_node("articles").of_get_count() // returns 2
+	lu_json.of_get_node("articles").of_get_node(1).of_get_node("name").of_get_value_string() // returns "watch"
+	
+	for ll_i = 1 to lu_json.of_get_node("articles").of_get_count()
+	  lu_article = lu_json.of_get_node("articles").of_get_node(ll_i)
+	  // loop through articles like that
+	  messagebox('article name', lu_article.of_get_node('name').of_get_value_string())
+	next
+	
+	// get a partial JSON string
+	ls_string = lu_json.of_get_node("articles").of_get_node(1).of_get_json_string()
+	messagebox('partial json', ls_string)
+catch (exception ex)
+	messagebox('json error', ex.getmessage(), stopsign!)
+end try
 ```
 
 
