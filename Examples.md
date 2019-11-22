@@ -60,7 +60,7 @@ This example shows how to create the JSON above.
 ```v
 u_json lu_json, lu_articles_node, lu_article
 long ll_i
-string ls_name[]
+string ls_name[], ls_string
 double ldo_price[]
 boolean lbo_stock[]
 
@@ -69,18 +69,23 @@ ldo_price = {208.3, 108.55}
 lbo_stock = {true, false}
 
 lu_json = create u_json
-lu_json.of_add_node("file_name").of_set_value("example.json")
-lu_json.of_add_node("number").of_set_value(5)
-lu_articles_node = lu_json.of_add_node("articles")
-
-for ll_i = 1 to upperbound(ls_name)
-  lu_article = lu_articles_node.of_add_node()
-  lu_article.of_add_node("name").of_set_value(ls_name[ll_i])
-  lu_article.of_add_node("price").of_set_value(ldo_price[ll_i])
-  lu_article.of_add_node("stock").of_set_value(lbo_stock[ll_i])
-next
-
-lu_json.of_get_json_string() // returns the example JSON string
+try
+	lu_json.of_add_node("file_name").of_set_value("example.json")
+	lu_json.of_add_node("number").of_set_value(5)
+	lu_articles_node = lu_json.of_add_node("articles")
+	
+	for ll_i = 1 to upperbound(ls_name)
+		lu_article = lu_articles_node.of_add_node()
+		lu_article.of_add_node("name").of_set_value(ls_name[ll_i])
+		lu_article.of_add_node("price").of_set_value(ldo_price[ll_i])
+		lu_article.of_add_node("stock").of_set_value(lbo_stock[ll_i])
+	next
+	
+	ls_string = lu_json.of_get_json_string() // returns the example JSON string
+	messagebox('json output', ls_string)
+catch (exception le_ex)
+	messagebox('json error', le_ex.getmessage(), stopsign!)
+end try
 ```
 
 
