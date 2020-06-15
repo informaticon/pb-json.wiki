@@ -26,8 +26,8 @@ of\_get\_value\_time()|time|Returns the value of the current node. Returns NULL 
 of\_key\_exists(as\_key)|boolean|Returns whether a key with the name as\_key exists in the current node
 of\_load\_file(string as\_path)|-|Loads a file at as\_path and parses it.
 of\_load\_string(string as\_json)|-|Loads a JSON string and parses it
-of\_replace\_node(long al\_index| u\_json au\_node)|u\_json
-of\_replace\_node(string as\_key| u\_json au\_node)|u\_json
+of\_replace\_node(long al\_index, u\_json au\_node)|u\_json|Replaces the node at al\_index with au\_node. Can be used for object and array nodes.
+of\_replace\_node(string as\_key, u\_json au\_node)|u\_json|Replaces the node at as\_key with au\_node. Can be used for object nodes.
 of\_reset()|u\_json|Resets the value of the current node
 of\_save\_into\_file(string as\_filename)|-|Generates the JSON and writes it to a file located in as\_filename
 of\_set\_value(boolean abo\_value)|u\_json|Sets the value of the current node. Changes the type to boolean if the current type is undefined, null, string or number. Changes the type to null if the passed argument is null and the current type is undefined, boolean, string or number.
